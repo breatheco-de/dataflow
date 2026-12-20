@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is archived.** Dataflow is no longer maintained or developed, and no issues, pull requests or security fixes will be accepted. It ran in production at 4Geeks from September 2022 to July 2025.
+>
+> To understand how the project worked, the pipelines that ran on it, and its known limitations, read the [engineering overview](memory-bank/engineering.md). For the product context and use cases, see [product.md](memory-bank/product.md).
+
 # What is Dataflow
 
 <img align="right" src="https://user-images.githubusercontent.com/426452/202270773-8569adeb-7909-4498-b9f5-185242e5680c.png" width="500" />
@@ -15,7 +20,7 @@ I was overwhelmed with all the [steps and products needed to deploy a serious da
 3. Deploy pipelines by pushing into git with continuous integration.
 4. Ingest or create datasets from any SQL Database, Heroku, Big Query and CSV files from buckets.
 
-Note: This product works and is being used to process thousands of records per day, but its being maintained by a small team and you may encounter some bugs along the way.
+Note: This product was used in production to process thousands of records per day. It is now archived and unmaintained, so expect bugs and outdated dependencies.
 
 ## How to use this project?
 
